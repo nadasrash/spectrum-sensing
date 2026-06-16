@@ -1,0 +1,32 @@
+# Generated datasets (large — produced by 01_data_generation)
+*_dataset_v3*.mat
+combined_*.mat
+bluetooth_*_dataset*.mat
+wifi_*_dataset*.mat
+zigbee_*_dataset*.mat
+
+# Training outputs
+scores_*/
+figures_*/
+norm_stats*.npz
+norm_stats*.mat
+scaler_feat_*.pkl
+multiseed_results.csv
+real_dataset.npz
+real_data_results.csv
+
+# OTA capture outputs (raw xlsx exports)
+iq_*.xlsx
+sweep_log.mat
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+*~
+
+# Note: model weights (CNN_psd.pt) and the single sample capture under
+# 03_ota_capture/sample_captures/ are committed on purpose for the demo.
